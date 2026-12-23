@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #0b2a4a;
+  --bg-deep: #071d35;
+  --surface: #f7f9fc;
+  --surface-alt: #e8eff7;
+  --text: #10233b;
+  --dim: #5b7189;
+  --border: #c9d6e4;
+  --accent: #ff6b1a;
+  --on-accent: #ffffff;
+  --go: #0e9f6e;
+  --on-bg: #eef4fb;
+  --on-bg-dim: #9db8d2;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #06182c;
+    --bg-deep: #04101f;
+    --surface: #10283f;
+    --surface-alt: #17334f;
+    --text: #e8f0f8;
+    --dim: #93a9bf;
+    --border: #27455f;
+    --accent: #ff7d33;
+    --on-accent: #1a0e04;
+    --go: #2fce94;
+    --on-bg: #eef4fb;
+    --on-bg-dim: #8aa6c0;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  }
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.04em;
+}
+
+/* Barcode strip built from hard-stop stripes */
+.barcode {
+  background-image: repeating-linear-gradient(
+    90deg,
+    currentColor 0 2px, transparent 2px 5px,
+    currentColor 5px 6px, transparent 6px 10px,
+    currentColor 10px 13px, transparent 13px 15px,
+    currentColor 15px 16px, transparent 16px 20px,
+    currentColor 20px 23px, transparent 23px 25px
+  );
+}
+
+/* Perforated tear line */
+.perf-x {
+  background-image: linear-gradient(90deg, var(--border) 55%, transparent 45%);
+  background-size: 10px 2px;
+  background-repeat: repeat-x;
+  height: 2px;
+}
+.perf-y {
+  background-image: linear-gradient(180deg, var(--border) 55%, transparent 45%);
+  background-size: 2px 10px;
+  background-repeat: repeat-y;
+  width: 2px;
+}

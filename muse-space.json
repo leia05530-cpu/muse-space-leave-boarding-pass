@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "拼假登机牌",
+  "version": "1.0.0",
+  "category": "旅行",
+  "tags": [
+    "拼假",
+    "年假",
+    "机票比价"
+  ],
+  "summary": "登机牌拼假算连休，月历加机票比价收藏",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

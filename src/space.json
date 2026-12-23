@@ -1,0 +1,8 @@
+{
+  "description": "登机牌视觉拼假月历机票收藏比价",
+  "entry": "client/dist/index.html",
+  "name": "拼假登机牌",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "leave-boarding-pass"
+}
